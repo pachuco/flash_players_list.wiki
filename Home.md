@@ -3,7 +3,15 @@ Welcome to the flash_players_list wiki!
 
 Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State 
 ------------|------------|--------|-----|-----------|-------------------|-------
-fmp<br>Bad Sector|a|a|a|a|a|a
-flxmp<br>Paul Lawitzki|a|a|a|a|a|a
-Flash Mod Player<br>STG|a|a|a|a|a|a
-hxMikMod<br>jouko|a|a|a|a|a|a
+**fmp**<br>Bad Sector|a|a|a|a|a|a
+**flxmp**<br>Paul Lawitzki|a|a|a|a|a|a
+**Flash Mod Player**<br>STG|a|a|a|a|a|a
+**hxMikMod**<br>jouko|a|a|a|a|a|a
+**FLOD**<br>Photon Storm|a|a|a|a|a|a
+**FLXM**<br>Photon Storm|a|a|a|a|a|a
+**FLYM**<br>Photon Storm|a|a|a|a|a|a
+**fl-hively**<br>pachuco|a|a|a|a|a|a
+**AS3 VGM Player**<br>Shiru|a|a|a|a|a|a
+**Flash SPC player**<br>hikipuro|a|a|a|a|a|a
+**Nitro In a Flash**<br>Henke37|a|a|a|a|a|a
+**SiON - the AS3 SoftSynth**<br>keim|a|a|a|a|a|a
