@@ -20,3 +20,6 @@ Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State
 **anoggplayer**<br>mico|a|a|a|a|a|a
 **TinySidFlash**<br>UnitZeroOne|a|a|a|a|a|a
 **flashModPlug**<br>UnitZeroOne|a|a|a|a|a|a
+**FlashNSF**<br>p1xl|a|a|a|a|a|a
+**Syntrax Flash Player v0.1**<br>Reiner Van Vliet|a|a|a|a|a|a
+**Atari 2600 TIA Sound Chip**<br>Suese|a|a|a|a|a|a
