@@ -15,3 +15,8 @@ Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State
 **Flash SPC player**<br>hikipuro|a|a|a|a|a|a
 **Nitro In a Flash**<br>Henke37|a|a|a|a|a|a
 **SiON - the AS3 SoftSynth**<br>keim|a|a|a|a|a|a
+**8bitboy**<br>Andre Michelle<br>Joa Ebert|a|a|a|a|a|a
+**FOggPlayer**<br>billthefarmer|a|a|a|a|a|a
+**anoggplayer**<br>mico|a|a|a|a|a|a
+**TinySidFlash**<br>UnitZeroOne|a|a|a|a|a|a
+**flashModPlug**<br>UnitZeroOne|a|a|a|a|a|a
