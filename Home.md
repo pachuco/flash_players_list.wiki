@@ -27,8 +27,10 @@ Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State
 ### Some Text ###
 [Some Text](assds)
 
-*Flash 9 and later
--fmp by Kostas "Bad Sector" Michalopoulos
+
+### fmp ###
+Kostas "Bad Sector" Michalopoulos
+
 Plays MOD and has basic XM support.
 Precalculates song and doesn't support loops in middle of tune?
  http://runtimelegend.com/tools/fmp/
