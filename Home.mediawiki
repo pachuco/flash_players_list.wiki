@@ -280,7 +280,7 @@ Tests:
 *
 
 Conclusion: In better state than flxmp but still bug riddled.
-Probably a much better choice over hxMikMod's XM playback.
+Probably a better choice over hxMikMod's XM playback.
 
 ==== FLYM ====
 Plays Atari ST register dumps. It's incomplete and has bugs.
