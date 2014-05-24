@@ -1,10 +1,10 @@
 Welcome to the flash_players_list wiki!
 
 
-Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State 
-------------|------------|--------|-----|-----------|-------------------|-------
-**[fmp](#fmp)**<br>Bad Sector|a|a|a|a|.mod .xm|a
-**[flxmp](#flxmp)**<br>Paul Lawitzki|a|a|a|a|.xm|a
+Name<br>Author | Flash ver.<br>language | Source | Lib | Webplayer | Supported formats | State 
+---------------|------------------------|--------|-----|-----------|-------------------|-------
+**[fmp](#fmp)**<br>Bad Sector                   |v9<br>|a|a|a|.mod .xm|a
+**[flxmp](#flxmp)**<br>Paul Lawitzki            |a|a|a|a|.xm|a
 **[Flash Mod Player](#Flash Mod Player)**<br>STG|a|a|a|a|.mod|a
 **[hxMikMod](#hxMikMod)**<br>jouko|a|a|a|a|a|a
 **[FLOD](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
@@ -15,20 +15,19 @@ Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State
 **[Flash SPC player]()**<br>hikipuro|a|a|a|a|a|a
 **[Nitro In a Flash]()**<br>Henke37|a|a|a|a|a|a
 **[SiON - the AS3 SoftSynth]()**<br>keim|a|a|a|a|a|a
-**[8bitboy]()**<br>Andre Michelle<br>Joa Ebert|a|a|a|a|a|a
-**[FOggPlayer]()**<br>billthefarmer|a|a|a|a|a|a
-**[anoggplayer]()**<br>mico|a|a|a|a|a|a
-**[TinySidFlash]()**<br>UnitZeroOne|a|a|a|a|a|a
-**[flashModPlug]()**<br>UnitZeroOne|a|a|a|a|a|a
-**[FlashNSF]()**<br>p1xl|a|a|a|a|a|a
+**[8bitboy]()**<br>Andre Michelle<br>Joa Ebert       |a|a|a|a|a|a
+**[FOggPlayer]()**<br>billthefarmer                  |a|a|a|a|a|a
+**[anoggplayer]()**<br>mico                          |a|a|a|a|a|a
+**[TinySidFlash]()**<br>UnitZeroOne                  |a|a|a|a|a|a
+**[flashModPlug]()**<br>UnitZeroOne                  |a|a|a|a|a|a
+**[FlashNSF]()**<br>p1xl                             |a|a|a|a|a|a
 **[Syntrax Flash Player v0.1]()**<br>Reiner Van Vliet|a|a|a|a|a|a
-**[Atari 2600 TIA Sound Chip]()**<br>Suese|a|a|a|a|a|a
-
-### Some Text ###
-[Some Text](assds)
+**[Atari 2600 TIA Sound Chip]()**<br>Suese           |a|a|a|a|a|a
 
 
-### fmp ### by Kostas "Bad Sector" Michalopoulos
+### fmp ### 
+
+by Kostas "Bad Sector" Michalopoulos
 
 Plays MOD and has basic XM support.
 Precalculates song and doesn't support loops in middle of tune?
