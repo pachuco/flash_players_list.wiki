@@ -6,7 +6,7 @@ Welcome to the flash_players_list wiki!
 !Name<br>Author
 !Flash ver.<br>language
 !Source
-!Lib
+!SWC
 !Webplayer
 !Supported formats
 !State
@@ -131,11 +131,19 @@ Welcome to the flash_players_list wiki!
 |.ogg
 |a
 |-
-|'''TinySidFlash'''<br>UnitZeroOne
+|'''anoggplayer'''<br>mico
+|v10<br>haxe
+|X
+| 
+|X
+|.ogg
+|a
+|-
+|'''Tiny'R'Sid'''<br>
 |v10<br>Alchemy
 | 
-| 
-| 
+|X
+|X
 |.sid
 |a
 |-
