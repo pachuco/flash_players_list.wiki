@@ -1,8 +1,8 @@
 Welcome to the flash_players_list wiki!
 
 
-{|
 
+{|
 !Name<br>Author
 !Flash ver.<br>language
 !Source
@@ -11,7 +11,7 @@ Welcome to the flash_players_list wiki!
 !Supported formats
 !State
 |-
-|'''[[#fmp|]]'''<br>Bad Sector
+|'''<a href="#fmp">fmp</a>'''<br>Bad Sector
 |v9<br>
 |a
 |a
@@ -19,7 +19,7 @@ Welcome to the flash_players_list wiki!
 |.mod .xm
 |a
 |-
-|'''[[#flxmp|flxmp]]'''<br>Paul Lawitzki
+|'''<a href="#flxmp">flxmp</a>'''<br>Paul Lawitzki
 |a
 |a
 |a
@@ -27,7 +27,7 @@ Welcome to the flash_players_list wiki!
 |.xm
 |a
 |-
-|'''[[#Flash%20Mod%20Player|Flash Mod Player]]'''<br>STG
+|'''<a href="#flashmodplayer">Flash Mod Player</a>'''<br>STG
 |a
 |a
 |a
@@ -35,7 +35,7 @@ Welcome to the flash_players_list wiki!
 |.mod
 |a
 |-
-|'''[[#hxMikMod|hxMikMod]]'''<br>jouko
+|'''<a href="#hxmikmod">hxMikMod</a>[[#hxMikMod|hxMikMod]]'''<br>jouko
 |a
 |a
 |a
@@ -43,7 +43,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[#FLOD|FLOD]]'''<br>Photon Storm
+|'''<a href="#flod">FLOD</a>'''<br>Photon Storm
 |a
 |a
 |a
@@ -51,7 +51,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[#FLOD|FLXM]]'''<br>Photon Storm
+|'''<a href="#flod">FLXM</a>'''<br>Photon Storm
 |a
 |a
 |a
@@ -59,7 +59,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[#FLOD|FLYM]]'''<br>Photon Storm
+|'''<a href="#flod">FLYM</a>'''<br>Photon Storm
 |a
 |a
 |a
@@ -67,7 +67,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|fl-hively]]'''<br>pachuco
+|'''<a href="#flhively">fl-hively</a>'''<br>pachuco
 |a
 |a
 |a
@@ -75,7 +75,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|AS3 VGM Player]]'''<br>Shiru
+|'''<a href="#as3vgm">AS3 VGM Player</a>'''<br>Shiru
 |a
 |a
 |a
@@ -83,7 +83,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|Flash SPC player]]'''<br>hikipuro
+|'''<a href="#flashspc">Flash SPC player</a>'''<br>hikipuro
 |a
 |a
 |a
@@ -91,7 +91,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|Nitro In a Flash]]'''<br>Henke37
+|'''<a href="#nitroflash">Nitro In a Flash</a>'''<br>Henke37
 |a
 |a
 |a
@@ -99,7 +99,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|SiON - the AS3 SoftSynth]]'''<br>keim
+|'''<a href="#sion">SiON - the AS3 SoftSynth</a>'''<br>keim
 |a
 |a
 |a
@@ -107,7 +107,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|8bitboy]]'''<br>Andre Michelle<br>Joa Ebert
+|'''<a href="#8bitboy">8bitboy</a>'''<br>Andre Michelle<br>Joa Ebert
 |a
 |a
 |a
@@ -115,7 +115,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|FOggPlayer]]'''<br>billthefarmer
+|'''<a href="#fogg">FOggPlayer</a>'''<br>billthefarmer
 |a
 |a
 |a
@@ -123,7 +123,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|anoggplayer]]'''<br>mico
+|'''<a href="#anoggplayer">anoggplayer</a>'''<br>mico
 |a
 |a
 |a
@@ -131,7 +131,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|TinySidFlash]]'''<br>UnitZeroOne
+|'''<a href="#tinysidflash">TinySidFlash</a>'''<br>UnitZeroOne
 |a
 |a
 |a
@@ -139,7 +139,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|flashModPlug]]'''<br>UnitZeroOne
+|'''<a href="#flashmodplug">flashModPlug</a>'''<br>UnitZeroOne
 |a
 |a
 |a
@@ -147,7 +147,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|FlashNSF]]'''<br>p1xl
+|'''<a href="#flashnsf">FlashNSF</a>'''<br>p1xl
 |a
 |a
 |a
@@ -155,7 +155,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|Syntrax Flash Player v0.1]]'''<br>Reiner Van Vliet
+|'''<a href="#syntrax">Syntrax Flash Player v0.1</a>'''<br>Reiner Van Vliet
 |a
 |a
 |a
@@ -163,7 +163,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |-
-|'''[[|Atari 2600 TIA Sound Chip]]'''<br>Suese
+|'''<a href="#a2600tia">Atari 2600 TIA Sound Chip</a>'''<br>Suese
 |a
 |a
 |a
