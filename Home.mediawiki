@@ -147,6 +147,14 @@ Welcome to the flash_players_list wiki!
 |.sid
 |a
 |-
+|'''TinySidFlash'''<br>UnitZeroOne
+|v10<br>Alchemy
+| 
+| 
+| 
+|.sid
+|a
+|-
 |'''flashModPlug'''<br>UnitZeroOne
 |v10<br>Alchemy
 | 
