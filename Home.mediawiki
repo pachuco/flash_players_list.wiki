@@ -1,31 +1,179 @@
 Welcome to the flash_players_list wiki!
 
 
-Name<br>Author | Flash ver.<br>language | Source | Lib | Webplayer | Supported formats | State 
----------------|------------------------|--------|-----|-----------|-------------------|-------
-**[fmp](#fmp)**<br>Bad Sector                   |v9<br>|a|a|a|.mod .xm|a
-**[flxmp](#flxmp)**<br>Paul Lawitzki            |a|a|a|a|.xm|a
-**[Flash Mod Player](#Flash Mod Player)**<br>STG|a|a|a|a|.mod|a
-**[hxMikMod](#hxMikMod)**<br>jouko|a|a|a|a|a|a
-**[FLOD](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
-**[FLXM](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
-**[FLYM](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
-**[fl-hively]()**<br>pachuco|a|a|a|a|a|a
-**[AS3 VGM Player]()**<br>Shiru|a|a|a|a|a|a
-**[Flash SPC player]()**<br>hikipuro|a|a|a|a|a|a
-**[Nitro In a Flash]()**<br>Henke37|a|a|a|a|a|a
-**[SiON - the AS3 SoftSynth]()**<br>keim|a|a|a|a|a|a
-**[8bitboy]()**<br>Andre Michelle<br>Joa Ebert       |a|a|a|a|a|a
-**[FOggPlayer]()**<br>billthefarmer                  |a|a|a|a|a|a
-**[anoggplayer]()**<br>mico                          |a|a|a|a|a|a
-**[TinySidFlash]()**<br>UnitZeroOne                  |a|a|a|a|a|a
-**[flashModPlug]()**<br>UnitZeroOne                  |a|a|a|a|a|a
-**[FlashNSF]()**<br>p1xl                             |a|a|a|a|a|a
-**[Syntrax Flash Player v0.1]()**<br>Reiner Van Vliet|a|a|a|a|a|a
-**[Atari 2600 TIA Sound Chip]()**<br>Suese           |a|a|a|a|a|a
+{|
+
+!Name<br>Author
+!Flash ver.<br>language
+!Source
+!Lib
+!Webplayer
+!Supported formats
+!State
+|-
+|'''[[#fmp|]]'''<br>Bad Sector
+|v9<br>
+|a
+|a
+|a
+|.mod .xm
+|a
+|-
+|'''[[#flxmp|flxmp]]'''<br>Paul Lawitzki
+|a
+|a
+|a
+|a
+|.xm
+|a
+|-
+|'''[[#Flash%20Mod%20Player|Flash Mod Player]]'''<br>STG
+|a
+|a
+|a
+|a
+|.mod
+|a
+|-
+|'''[[#hxMikMod|hxMikMod]]'''<br>jouko
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[#FLOD|FLOD]]'''<br>Photon Storm
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[#FLOD|FLXM]]'''<br>Photon Storm
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[#FLOD|FLYM]]'''<br>Photon Storm
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|fl-hively]]'''<br>pachuco
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|AS3 VGM Player]]'''<br>Shiru
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|Flash SPC player]]'''<br>hikipuro
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|Nitro In a Flash]]'''<br>Henke37
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|SiON - the AS3 SoftSynth]]'''<br>keim
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|8bitboy]]'''<br>Andre Michelle<br>Joa Ebert
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|FOggPlayer]]'''<br>billthefarmer
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|anoggplayer]]'''<br>mico
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|TinySidFlash]]'''<br>UnitZeroOne
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|flashModPlug]]'''<br>UnitZeroOne
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|FlashNSF]]'''<br>p1xl
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|Syntrax Flash Player v0.1]]'''<br>Reiner Van Vliet
+|a
+|a
+|a
+|a
+|a
+|a
+|-
+|'''[[|Atari 2600 TIA Sound Chip]]'''<br>Suese
+|a
+|a
+|a
+|a
+|a
+|a
+|}
 
 
-### fmp ### 
+=== fmp ===
 
 by Kostas "Bad Sector" Michalopoulos
 
