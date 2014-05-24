@@ -12,7 +12,7 @@ Welcome to the flash_players_list wiki!
 !State
 |-
 |'''fmp'''<br>Bad Sector
-|v9<br>
+|v9<br>haxe
 |a
 |a
 |a
@@ -20,7 +20,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''flxmp'''<br>Paul Lawitzki
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -28,7 +28,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''Flash Mod Player'''<br>STG
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -192,7 +192,8 @@ Plays XM. Haven't tried.
 === Flash Mod Player ===
 by STG
 
-Plays MOD. Not exactly accurate.
+Plays 4ch MOD. Not exactly accurate. No invert loop effect.
+FLOD recommended instead.
 *[https://github.com/stg/Flash-ProTracker-Mod-Player-AS3]
 *[http://wiki.forskningsavd.se/index.php/Flash_Mod_Player]
 
