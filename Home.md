@@ -3,13 +3,13 @@ Welcome to the flash_players_list wiki!
 
 Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State 
 ------------|------------|--------|-----|-----------|-------------------|-------
-**[fmp](#fmp)**<br>Bad Sector|a|a|a|a|a|a
-**[flxmp]()**<br>Paul Lawitzki|a|a|a|a|a|a
-**[Flash Mod Player]()**<br>STG|a|a|a|a|a|a
-**[hxMikMod]()**<br>jouko|a|a|a|a|a|a
-**[FLOD]()**<br>Photon Storm|a|a|a|a|a|a
-**[FLXM]()**<br>Photon Storm|a|a|a|a|a|a
-**[FLYM]()**<br>Photon Storm|a|a|a|a|a|a
+**[fmp](#fmp)**<br>Bad Sector|a|a|a|a|.mod .xm|a
+**[flxmp](#flxmp)**<br>Paul Lawitzki|a|a|a|a|.xm|a
+**[Flash Mod Player](#Flash Mod Player)**<br>STG|a|a|a|a|.mod|a
+**[hxMikMod](#hxMikMod)**<br>jouko|a|a|a|a|a|a
+**[FLOD](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
+**[FLXM](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
+**[FLYM](#FLOD)**<br>Photon Storm|a|a|a|a|a|a
 **[fl-hively]()**<br>pachuco|a|a|a|a|a|a
 **[AS3 VGM Player]()**<br>Shiru|a|a|a|a|a|a
 **[Flash SPC player]()**<br>hikipuro|a|a|a|a|a|a
@@ -28,8 +28,7 @@ Name/Author | Flash ver. | Source | Lib | Webplayer | Supported formats | State
 [Some Text](assds)
 
 
-### fmp ###
-Kostas "Bad Sector" Michalopoulos
+### fmp ### by Kostas "Bad Sector" Michalopoulos
 
 Plays MOD and has basic XM support.
 Precalculates song and doesn't support loops in middle of tune?
