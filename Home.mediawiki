@@ -16,7 +16,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|.mod .xm
+|.mod, .xm
 |a
 |-
 |'''flxmp'''<br>Paul Lawitzki
@@ -36,11 +36,11 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''hxMikMod'''<br>jouko
+|v10<br>haxe
 |a
 |a
 |a
-|a
-|a
+|.it, .mod, .s3m, .xm
 |a
 |-
 |'''FLOD'''<br>Photon Storm
@@ -48,7 +48,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.mod, amiga misc
 |a
 |-
 |'''FLXM'''<br>Photon Storm
@@ -56,7 +56,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.xm
 |a
 |-
 |'''FLYM'''<br>Photon Storm
@@ -64,7 +64,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.ym
 |a
 |-
 |'''fl-hively'''<br>pachuco
@@ -72,7 +72,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.ahx, .hvl
 |a
 |-
 |'''AS3 VGM Player'''<br>Shiru
@@ -80,7 +80,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.vgm(Sega PSG only)
 |a
 |-
 |'''Flash SPC player'''<br>hikipuro
@@ -88,7 +88,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.spc
 |a
 |-
 |'''Nitro In a Flash'''<br>Henke37
@@ -104,7 +104,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.mid, .mml
 |a
 |-
 |'''8bitboy'''<br>Andre Michelle<br>Joa Ebert
@@ -112,7 +112,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.mod
 |a
 |-
 |'''FOggPlayer'''<br>billthefarmer
@@ -120,7 +120,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.ogg
 |a
 |-
 |'''anoggplayer'''<br>mico
@@ -128,7 +128,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.ogg
 |a
 |-
 |'''TinySidFlash'''<br>UnitZeroOne
@@ -136,7 +136,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.sid
 |a
 |-
 |'''flashModPlug'''<br>UnitZeroOne
@@ -152,7 +152,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.nsf, .nsfe
 |a
 |-
 |'''Syntrax Flash Player v0.1'''<br>Reiner Van Vliet
@@ -160,7 +160,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|.jxs
 |a
 |-
 |'''Atari 2600 TIA Sound Chip'''<br>Suese
@@ -168,7 +168,7 @@ Welcome to the flash_players_list wiki!
 |a
 |a
 |a
-|a
+|N/A
 |a
 |}
 
@@ -179,20 +179,24 @@ Welcome to the flash_players_list wiki!
 by Kostas "Bad Sector" Michalopoulos
 
 Plays MOD and has basic XM support.
-Precalculates song and doesn't support loops in middle of tune?
+
+Precalculates whole song and probably doesn't support loops in middle of tune for this very reason.
 *[http://runtimelegend.com/tools/fmp/]
 *[https://github.com/badsector/fmp/]
 
 === flxmp ===
 by Paul Lawitzki
 
-Plays XM. Haven't tried.
+Rather basic XM player with missing effects(like arpeggios). Recommended for basic tunes.
+
+Plays Jeroen Tel's Stranglehold rather well.
 *[http://code.google.com/p/flxmp/]
 
 === Flash Mod Player ===
 by STG
 
 Plays 4ch MOD. Not exactly accurate. No invert loop effect.
+
 FLOD recommended instead.
 *[https://github.com/stg/Flash-ProTracker-Mod-Player-AS3]
 *[http://wiki.forskningsavd.se/index.php/Flash_Mod_Player]
@@ -201,18 +205,25 @@ FLOD recommended instead.
 by jouko
 
 Why do people insist on porting MikMod????? MikMod is notoriously bad in general.
+
 .mod: high note troubles, broken effects; note retrigger is wrongly timed, portamento hiccups, no invert loop.
+
 .s3m: somewhat decent. Spotted one case of broken vibrato.
-.xm: chokes on Jeroen Tell - Stranglehold, broken envelopes. One tune actually breaks the player and prevents it from playing any tune at all
+
+.xm: chokes on Jeroen Tel - Stranglehold, broken envelopes. One tune actually breaks the player and prevents it from playing any other tune at all.
+
 .it: doesn't even load tunes half of the time.
-Conclusion: bad bad bad bad!
+
+Conclusion: Overall bad. Works when it pleases. Does so wrongly often.
 *[http://code.google.com/p/hxmikmod/]
 
 === FLOD/FLXM/FLYM ===
 by Photon Storm
 
 FLOD plays MOD and a few other amiga formats. Pretty good.
+
 FLXM plays XM. Has been integrated into FLOD. Somewhat buggy.
+
 FLYM plays AtariST register dumps. It's incomplete and has bugs.
 *[https://github.com/photonstorm/Flod]
 *[http://www.photonstorm.com/flod]
@@ -227,6 +238,7 @@ Plays AHX/HVL. Grows in paralell with Xeron's hively replayer.
 by Shiru
 
 VGM player. Only SN76489(Sega PSG) is supported.
+
 Provided example tune sounds somewhat off from VGMplay.
 *[http://shiru.untergrund.net/code.shtml]
 
@@ -234,7 +246,9 @@ Provided example tune sounds somewhat off from VGMplay.
 by hikipuro
 
 Alchemy port of Blargg's snes_spc.
+
 Example player on page plays at wrong pitch, but only because author couldn't be arsed to use a reasmpler.
+
 This is because replayer outputs at 32khz instead of 44.1khz. Works well otherwise.
 *[http://hkpr.info/flash/spcplayer/en.php]
 
@@ -269,6 +283,7 @@ Usable web player. No swc lib or source otherwise.
 by Reiner Van Vliet
 
 Usable webplayer.
+
 Zip download doesn't work but you can look at site's songs.xml to see how it's used.
 *[http://www.finished.nl/flashsynth.html]
 
