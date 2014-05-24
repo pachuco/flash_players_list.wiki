@@ -195,7 +195,7 @@ Precalculates whole song and probably doesn't support loops in middle of tune fo
 by Paul Lawitzki
 
 Rather basic XM player with missing effects(like arpeggios).
-Not accurate at all. Recommended for basic tunes.
+Not accurate at all. Recommended only for basic tunes.
 
 Plays Jeroen Tel's Stranglehold rather well.
 *[http://code.google.com/p/flxmp/]
@@ -255,6 +255,9 @@ Supported formats are:
     Jochen Hippel (regular and COSO formats, 4 voices only)
     Rob Hubbard
 
+As a note, including the player for your format directly instead of the FileLoader class will reduce file size of generated swf. This is probably so because FileLoader will include ALL replayers.
+
+For details, compare demo3.as with demo4.as form /photonstorm/Flod/tree/master/Flod 4.1/demos
 
 -FLXM plays XM. Use FLOD instead since FLXM has been merged with it. This is quite buggy.
 
