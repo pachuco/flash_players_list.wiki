@@ -175,7 +175,6 @@ Welcome to the flash_players_list wiki!
 == Replayers ==
 
 === fmp ===
-
 by Kostas "Bad Sector" Michalopoulos
 
 Plays MOD and has basic XM support.
@@ -223,6 +222,31 @@ Conclusion: Overall bad. Works when it pleases. Does so wrongly often.
 by Photon Storm
 
 -FLOD plays MOD and a few other amiga formats. Pretty good.
+
+Supported formats are:
+
+    FastTracker II XM PC + DigiBooster Pro 2.18 detection
+    The Ultimate Soundtracker (Karsten Obarski)
+    DOC Soundtracker 9, DOC Soundtracker 2.0
+    Master Soundtracker
+    Soundtracker 2.3, Soundtracker 2.5
+    NoiseTracker 1.0, NoiseTracker 1.1, NoiseTracker 2.0
+    His Master’s NoiseTracker
+    ProTracker 1.0, ProTracker 1.1, ProTracker 1.2
+    SoundFX 1.0, SoundFX 1.8, SoundFX 1.9, SoundFX 2.0
+    FutureComposer 1.0, FutureComposer 1.2, FutureComposer 1.3, FutureComposer 1.4
+    SidMON
+    SidMON II
+    Brian Postma's SoundMon 1.0, 2.0 and 3.0
+    DeltaMusic 1.0
+    DeltaMusic 2.0, Delta Music 2.2
+    Digital Mugician
+    Digital Mugician 7 Voices
+    David Whittaker
+    FredEd
+    Jochen Hippel (regular and COSO formats, 4 voices only)
+    Rob Hubbard
+
 
 -FLXM plays XM. Use FLOD instead since FLXM has been merged with it. This is quite buggy.
 
@@ -295,9 +319,14 @@ Usable web player. No swc lib or source otherwise.
 === Syntrax Flash Player v0.1 ===
 by Reiner Van Vliet
 
-Usable webplayer.
+Usable webplayer. There was also a lib, but the zip link is dead.
+You can look at site's songs.xml to see how it's used.
 
-Zip download doesn't work but you can look at site's songs.xml to see how it's used.
+Outputs only mono and has bugs in effect implementation:
+
+-METALNOISE causes runtime error
+
+-*PASS and SQUASH are not 100% accurate
 *[http://www.finished.nl/flashsynth.html]
 
 === 8bitboy ===
@@ -320,4 +349,5 @@ Zip download doesn't work but you can look at site's songs.xml to see how it's u
 === Atari 2600 TIA Sound Chip for AS3 / Flash ===
 by Suese
 
+Not really a replayer of any format, but a sound chip emulator.
 *[http://www.ludumdare.com/compo/2012/12/14/atari-2600-tia-sound-chip-for-as3-flash/]
