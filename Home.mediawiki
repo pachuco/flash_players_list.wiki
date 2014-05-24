@@ -187,7 +187,8 @@ Precalculates whole song and probably doesn't support loops in middle of tune fo
 === flxmp ===
 by Paul Lawitzki
 
-Rather basic XM player with missing effects(like arpeggios). Recommended for basic tunes.
+Rather basic XM player with missing effects(like arpeggios).
+Not accurate at all. Recommended for basic tunes.
 
 Plays Jeroen Tel's Stranglehold rather well.
 *[http://code.google.com/p/flxmp/]
@@ -223,10 +224,18 @@ by Photon Storm
 
 -FLOD plays MOD and a few other amiga formats. Pretty good.
 
--FLXM plays XM. Has been integrated into FLOD. Somewhat buggy.
+-FLXM plays XM. Use FLOD instead since FLXM has been merged with it. This is quite buggy.
 
 One particular nasty bug is Pattern Break(Dxx) effect at the end of song, which causes player to fail looping.
-Be sure to replace that with Position Jump(Bxx) or remove it entirely and use restart song option.
+Be sure to replace that with Position Jump(Bxx) or remove it entirely and use song restart position option.
+
+Tests:
+*[http://modarchive.org/module.php?46508 Stranglehold]: Plays ok, fails to loop(see above).
+*[http://modarchive.org/module.php?34082 A synthetic device]: Pan failure at the beginning. Spectacular tuning failure halfway.
+*
+
+Conclusion: In better state than flxmp but still bug riddled.
+Probably a much better choice over hxMikMod.
 
 -FLYM plays AtariST register dumps. It's incomplete and has bugs.
 *[https://github.com/photonstorm/Flod]
@@ -235,7 +244,7 @@ Be sure to replace that with Position Jump(Bxx) or remove it entirely and use re
 === fl-hively ===
 by pachuco
 
-Plays AHX/HVL. Grows in paralell with Xeron's hively replayer.
+Plays AHX/HVL. Grows in parallel with Xeron's hively replayer.
 *[https://github.com/pachuco/fl-hively]
 
 === AS3 VGM Player ===
@@ -251,7 +260,7 @@ by hikipuro
 
 Alchemy port of Blargg's snes_spc.
 
-Example player on page plays at wrong pitch, but only because author couldn't be arsed to use a reasmpler.
+Example player on page plays at wrong pitch, but only because author couldn't be arsed to use a resampler.
 
 This is because replayer outputs at 32khz instead of 44.1khz. Works well otherwise.
 *[http://hkpr.info/flash/spcplayer/en.php]
