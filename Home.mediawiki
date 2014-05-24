@@ -266,7 +266,7 @@ Supported formats are:
 
 As a note, including the player for your format directly instead of the FileLoader class will reduce file size of generated swf. This is probably so because FileLoader will include ALL replayers.
 
-For details, compare demo3.as with demo4.as form /photonstorm/Flod/tree/master/Flod 4.1/demos
+For details, compare demo3.as with demo4.as from /photonstorm/Flod/tree/master/Flod_4.1/demos
 
 ==== FLXM ====
 Plays XM. Has been integrated in FLOD. This is quite a buggy replayer.
