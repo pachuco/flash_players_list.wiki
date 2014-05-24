@@ -210,7 +210,8 @@ Why do people insist on porting MikMod????? MikMod is notoriously bad in general
 
 .s3m: somewhat decent. Spotted one case of broken vibrato.
 
-.xm: chokes on Jeroen Tel - Stranglehold, broken envelopes. One tune actually breaks the player and prevents it from playing any other tune at all.
+.xm: chokes on Jeroen Tel - Stranglehold, broken envelopes.
+One tune actually breaks the player and prevents it from playing any other tune at all.
 
 .it: doesn't even load tunes half of the time.
 
@@ -220,11 +221,14 @@ Conclusion: Overall bad. Works when it pleases. Does so wrongly often.
 === FLOD/FLXM/FLYM ===
 by Photon Storm
 
-FLOD plays MOD and a few other amiga formats. Pretty good.
+-FLOD plays MOD and a few other amiga formats. Pretty good.
 
-FLXM plays XM. Has been integrated into FLOD. Somewhat buggy.
+-FLXM plays XM. Has been integrated into FLOD. Somewhat buggy.
 
-FLYM plays AtariST register dumps. It's incomplete and has bugs.
+One particular nasty bug is Pattern Break(Dxx) effect at the end of song, which causes player to fail looping.
+Be sure to replace that with Position Jump(Bxx) or remove it entirely and use restart song option.
+
+-FLYM plays AtariST register dumps. It's incomplete and has bugs.
 *[https://github.com/photonstorm/Flod]
 *[http://www.photonstorm.com/flod]
 
