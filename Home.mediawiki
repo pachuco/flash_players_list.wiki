@@ -44,7 +44,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''FLOD'''<br>Photon Storm
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -52,7 +52,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''FLXM'''<br>Photon Storm
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -60,7 +60,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''FLYM'''<br>Photon Storm
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -68,7 +68,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''fl-hively'''<br>pachuco
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -76,7 +76,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''AS3 VGM Player'''<br>Shiru
-|a
+|v10<br>AS3
 |a
 |a
 |a
@@ -84,7 +84,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''Flash SPC player'''<br>hikipuro
-|a
+|v10<br>Alchemy, AS3
 |a
 |a
 |a
@@ -156,7 +156,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''Syntrax Flash Player v0.1'''<br>Reiner Van Vliet
-|a
+|v9
 |a
 |a
 |a
