@@ -291,6 +291,7 @@ Plays Atari ST register dumps. It's incomplete and has bugs.
 by pachuco
 
 Plays AHX/HVL. Grows in parallel with Xeron's hively replayer.
+Is accurate.
 *[https://github.com/pachuco/fl-hively]
 
 === AS3 VGM Player ===
@@ -298,7 +299,8 @@ by Shiru
 
 VGM player. Only SN76489(Sega PSG) is supported.
 
-Provided example tune sounds somewhat off from VGMplay.
+Uses 16bit LFSR, so noise channel will have lower pitch than some other emulations that use 15bit one.
+This was also the case with different versions of the real chips.
 *[http://shiru.untergrund.net/code.shtml]
 
 === Flash SPC player ===
