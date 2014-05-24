@@ -164,7 +164,7 @@ Welcome to the flash_players_list wiki!
 |a
 |-
 |'''Atari 2600 TIA Sound Chip'''<br>Suese
-|a
+|v10<br>AS3
 |X
 | 
 | 
@@ -300,6 +300,21 @@ Nintendo DS .sdat player. Haven't tried.
 Claims to play MML and midi. Midi playback quality is supposedly 'questionable'. Haven't tried.
 *[https://sites.google.com/site/sioncenter/]
 
+=== 8bitboy ===
+
+*[http://8bitboy.popforge.de/]
+
+=== FOggPlayer ===
+
+*[http://foggplayer.sourceforge.net/]
+
+=== anoggplayer ===
+
+*[http://code.google.com/p/anoggplayer/]
+
+=== Tiny'R'Sid ===
+
+*[http://www.wothke.ch/tinyrsid/index.php/component/ars/repository/tinyrsid/tinyrsid-0-7-4]
 
 === TinySidFlash ===
 
@@ -328,22 +343,6 @@ Outputs only mono and has bugs in effect implementation:
 
 -*PASS and SQUASH are not 100% accurate
 *[http://www.finished.nl/flashsynth.html]
-
-=== 8bitboy ===
-
-*[http://8bitboy.popforge.de/]
-
-=== Tiny'R'Sid ===
-
-*[http://www.wothke.ch/tinyrsid/index.php/component/ars/repository/tinyrsid/tinyrsid-0-7-4]
-
-=== FOggPlayer ===
-
-*[http://foggplayer.sourceforge.net/]
-
-=== anoggplayer ===
-
-*[http://code.google.com/p/anoggplayer/]
 
 == Miscelaneous ==
 === Atari 2600 TIA Sound Chip for AS3 / Flash ===
