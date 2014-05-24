@@ -13,81 +13,81 @@ Welcome to the flash_players_list wiki!
 |-
 |'''fmp'''<br>Bad Sector
 |v9<br>haxe
-|a
-|a
-|a
+|X
+| 
+|X
 |.mod, .xm
 |a
 |-
 |'''flxmp'''<br>Paul Lawitzki
 |v10<br>AS3
-|a
-|a
-|a
+|X
+| 
+| 
 |.xm
 |a
 |-
 |'''Flash Mod Player'''<br>STG
 |v10<br>AS3
-|a
-|a
-|a
+|X
+| 
+| 
 |.mod
 |a
 |-
 |'''hxMikMod'''<br>jouko
 |v10<br>haxe
-|a
-|a
-|a
+|X
+| 
+|X
 |.it, .mod, .s3m, .xm
 |a
 |-
 |'''FLOD'''<br>Photon Storm
 |v10<br>AS3
-|a
-|a
-|a
-|.mod, amiga misc
+|X
+| 
+|X
+|.mod, .xm, amiga misc
 |a
 |-
 |'''FLXM'''<br>Photon Storm
 |v10<br>AS3
-|a
-|a
-|a
+|X
+| 
+| 
 |.xm
 |a
 |-
 |'''FLYM'''<br>Photon Storm
 |v10<br>AS3
-|a
-|a
-|a
+|X
+| 
+| 
 |.ym
 |a
 |-
 |'''fl-hively'''<br>pachuco
 |v10<br>AS3
-|a
-|a
-|a
+|X
+| 
+|X
 |.ahx, .hvl
 |a
 |-
 |'''AS3 VGM Player'''<br>Shiru
 |v10<br>AS3
-|a
-|a
-|a
+|X
+| 
+| 
 |.vgm(Sega PSG only)
 |a
 |-
 |'''Flash SPC player'''<br>hikipuro
 |v10<br>Alchemy, AS3
-|a
-|a
-|a
+|X
+|X
+| 
 |.spc
 |a
 |-
@@ -109,65 +109,65 @@ Welcome to the flash_players_list wiki!
 |-
 |'''8bitboy'''<br>Andre Michelle<br>Joa Ebert
 |a
-|a
-|a
-|a
+|X
+| 
+|X
 |.mod
 |a
 |-
 |'''FOggPlayer'''<br>billthefarmer
-|a
-|a
-|a
-|a
+|v10<br>haxe
+|X
+| 
+|X
 |.ogg
 |a
 |-
 |'''anoggplayer'''<br>mico
-|a
-|a
-|a
-|a
+|v10<br>haxe
+|X
+| 
+|X
 |.ogg
 |a
 |-
 |'''TinySidFlash'''<br>UnitZeroOne
-|a
-|a
-|a
-|a
+|v10<br>Alchemy
+| 
+| 
+| 
 |.sid
 |a
 |-
 |'''flashModPlug'''<br>UnitZeroOne
-|a
-|a
-|a
-|a
+|v10<br>Alchemy
+| 
+| 
+| 
 |a
 |a
 |-
 |'''FlashNSF'''<br>p1xl
-|a
-|a
-|a
-|a
+|v10<br>Alchemy
+| 
+| 
+|X
 |.nsf, .nsfe
 |a
 |-
 |'''Syntrax Flash Player v0.1'''<br>Reiner Van Vliet
 |v9
-|a
-|a
-|a
+| 
+| 
+|X
 |.jxs
 |a
 |-
 |'''Atari 2600 TIA Sound Chip'''<br>Suese
 |a
-|a
-|a
-|a
+|X
+| 
+| 
 |N/A
 |a
 |}
