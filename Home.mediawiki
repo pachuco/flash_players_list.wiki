@@ -291,7 +291,7 @@ Plays Atari ST register dumps. It's incomplete and has bugs.
 by pachuco
 
 Plays AHX/HVL. Grows in parallel with Xeron's hively replayer.
-Is accurate.
+Is accurate. CPU consumption is somewhat high.
 *[https://github.com/pachuco/fl-hively]
 
 === AS3 VGM Player ===
