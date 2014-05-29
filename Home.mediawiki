@@ -71,8 +71,16 @@ Welcome to the flash_players_list wiki!
 |v10<br>AS3
 |X
 | 
-|X
+| 
 |.ahx, .hvl
+|a
+|-
+|'''fl-OrgPlayer'''<br>pachuco
+|v10<br>AS3
+|X
+| 
+| 
+|.org
 |a
 |-
 |'''AS3 VGM Player'''<br>Shiru
@@ -294,6 +302,15 @@ Plays AHX/HVL. Grows in parallel with Xeron's hively replayer.
 
 Is accurate. CPU consumption is somewhat high.
 *[https://github.com/pachuco/fl-hively]
+
+=== fl-OrgPlayer ===
+by pachuco
+
+Plays Organya 02 and 03 formats.
+
+Is accurate. CPU consumption is somewhat high.
+Is quite large due to 800 something KB soundbank.
+*[https://github.com/pachuco/fl-OrgPlayer]
 
 === AS3 VGM Player ===
 by Shiru
