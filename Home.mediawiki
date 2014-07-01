@@ -300,7 +300,7 @@ by pachuco
 
 Plays AHX/HVL. Grows in parallel with Xeron's hively replayer.
 
-Is accurate. CPU consumption is somewhat high.
+Is accurate.
 *[https://github.com/pachuco/fl-hively]
 
 === fl-OrgPlayer ===
@@ -308,7 +308,7 @@ by pachuco
 
 Plays Organya 02 and 03 formats.
 
-Is accurate. CPU consumption is somewhat high.
+Is accurate.
 Is quite large due to 800 something KB soundbank.
 *[https://github.com/pachuco/fl-OrgPlayer]
 
