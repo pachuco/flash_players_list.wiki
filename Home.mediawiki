@@ -356,10 +356,15 @@ Claims to play MML and midi. Midi playback quality is supposedly 'questionable'.
 
 === FOggPlayer ===
 
+Quite small and fast.
+Written in haxe2 and needs a bit of beating before it can run in haxe3.
+Code is not exactly pretty to look at.
 *[http://foggplayer.sourceforge.net/]
 
 === anoggplayer ===
 
+Derived from FOggPlayer circa 2009.
+FOgg updated in the meanwhile(2011), so it's recommended you use that instead.
 *[http://code.google.com/p/anoggplayer/]
 
 === HookOggVorbisLib ===
