@@ -131,7 +131,7 @@ Welcome to the flash_players_list wiki!
 |.ogg
 |a
 |-
-|'''anoggplayer'''<br>mico
+|'''FOggPlayer'''<br>billthefarmer
 |v10<br>haxe
 |X
 | 
@@ -144,6 +144,14 @@ Welcome to the flash_players_list wiki!
 |X
 | 
 |X
+|.ogg
+|a
+|-
+|'''HookOggVorbisLib'''<br>Hook
+|v10<br>Alchemy, AS3
+| 
+|X
+| 
 |.ogg
 |a
 |-
@@ -353,6 +361,13 @@ Claims to play MML and midi. Midi playback quality is supposedly 'questionable'.
 === anoggplayer ===
 
 *[http://code.google.com/p/anoggplayer/]
+
+=== HookOggVorbisLib ===
+
+Ogg encoder and decoder. First example player seems to botch up the pitch and second one doesn't work past the first quarter of a second.
+Is rather large due to Alchemy/CrossBridge static dependencies.
+Have not yet tried the lib itself.
+*[http://labs.byhook.com/2011/02/22/ogg-vorbis-encoder-decoder-for-flash/]
 
 === Tiny'R'Sid ===
 
