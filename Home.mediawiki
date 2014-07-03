@@ -369,9 +369,9 @@ FOgg updated in the meanwhile(2011), so it's recommended you use that instead.
 
 === HookOggVorbisLib ===
 
-Ogg encoder and decoder. First example player seems to botch up the pitch and second one doesn't work past the first quarter of a second.
+Ogg encoder and decoder. First example player botches up the pitch and second one doesn't work past the first quarter of a second. Appears to be quite slow.
 Is rather large due to Alchemy/CrossBridge static dependencies.
-Have not yet tried the lib itself.
+Have not yet tried the lib by itself.
 *[http://labs.byhook.com/2011/02/22/ogg-vorbis-encoder-decoder-for-flash/]
 
 === Tiny'R'Sid ===
