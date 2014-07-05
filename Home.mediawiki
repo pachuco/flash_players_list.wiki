@@ -293,7 +293,7 @@ Be sure to replace that with Position Jump(Bxx) or remove it entirely and use so
 Tests:
 *[http://modarchive.org/module.php?46508 Stranglehold]: Plays ok, fails to loop(see above).
 *[http://modarchive.org/module.php?34082 A synthetic device]: Pan failure at the beginning. Spectacular tuning failure halfway.
-*
+*[http://modarchive.org/module.php?148692 pacboost => extended]: Note cuts(ECx) are not interpreted correctly/at all.
 
 Conclusion: In better state than flxmp but still bug riddled.
 Probably a better choice over hxMikMod's XM playback.
