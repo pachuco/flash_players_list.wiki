@@ -255,6 +255,7 @@ by Photon Storm
 
 ==== FLOD ====
 Plays MOD, XM and a few other amiga formats. The playback for MOD and the amiga formats is good.
+
 On second thought, mod songs with speed under 4 tend to have some effects broken. 0xx in particular.
 
 See http://modarchive.org/module.php?46410
