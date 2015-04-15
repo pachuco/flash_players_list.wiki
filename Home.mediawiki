@@ -83,6 +83,14 @@ Welcome to the flash_players_list wiki!
 |.org
 |a
 |-
+|'''fl-pt2play'''<br>pachuco
+|v10<br>AS3
+|X
+| 
+| 
+|.mod
+|a
+|-
 |'''AS3 VGM Player'''<br>Shiru
 |v10<br>AS3
 |X
@@ -321,8 +329,15 @@ by pachuco
 Plays Organya 02 and 03 formats.
 
 Is accurate.
-Is quite large due to 800 something KB soundbank.
 *[https://github.com/pachuco/fl-OrgPlayer]
+
+=== fl-pt2play ===
+by pachuco
+
+Plays ProTracker format with amiga limitations.
+
+Currently more accurate than FLOD. Needs some bugfixing/cleaning.
+*[https://github.com/pachuco/fl-pt2play]
 
 === AS3 VGM Player ===
 by Shiru
