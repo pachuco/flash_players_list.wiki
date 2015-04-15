@@ -254,11 +254,11 @@ Conclusion: Overall bad. Works when it pleases. Does so wrongly often.
 by Photon Storm
 
 ==== FLOD ====
-Plays MOD, XM and a few other amiga formats. The playback for MOD and the amiga formats is good.
+Plays MOD, XM and a few other amiga formats. Mod playback is not always accurate.
 
-On second thought, mod songs with speed under 4 tend to have some effects broken. 0xx in particular.
+Mod songs with speed under 4 tend to have broken effects. 0xx in particular.
 
-See http://modarchive.org/module.php?46410
+Some of the other effects are broken overall, like 5xx
 
 Supported formats are:
 
@@ -379,7 +379,7 @@ Have not yet tried the lib by itself.
 *[http://labs.byhook.com/2011/02/22/ogg-vorbis-encoder-decoder-for-flash/]
 
 === Tiny'R'Sid ===
-
+Not entirely accurate, but does its job and is fast.
 *[http://www.wothke.ch/tinyrsid/index.php/component/ars/repository/tinyrsid/tinyrsid-0-7-4]
 
 === TinySidFlash ===
